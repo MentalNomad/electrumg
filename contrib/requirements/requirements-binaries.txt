@@ -1,0 +1,5 @@
+PyQt6
+
+# we need at least cryptography>=2.1 for electrum.crypto,
+# dnspython 2.9 requires cryptography>=50.0.2 for DNSSEC operations.
+cryptography>=50.0.2

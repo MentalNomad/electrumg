@@ -1,0 +1,221 @@
+{
+  "source_commit": "9ccaacedfe8f0fe378348a16ff19292bd3c05808",
+  "source": "https://github.com/BTCGPU/electrum",
+  "password": "public ElectrumG migration test password",
+  "warning": "Public synthetic keys. Never fund these wallets.",
+  "wallets": {
+    "standard": {
+      "file": "standard.wallet",
+      "sha256": "f999805514f515caf5150c0bcdde4cf3c0e6be3bad3099a92f9a33c4968128b5",
+      "encrypted": false,
+      "addresses": {
+        "receiving": [
+          "GfDgK26xXn6ZiJUnzL5DRgwwV7q86E28cq",
+          "GRA7yJPv6HvgqvZexnsXLFDGt9H2bAhsdW",
+          "GNDpnkXtZrZUhXGKHWNtabzpq6W11PKQo2"
+        ],
+        "change": [
+          "GcHaQfge99xouitnB7gRJTta1KGfqFqwFq",
+          "GZHhEaMRVkqdJpYD2DRubJuqgeKrndVUxp",
+          "GTwth63LcMkGD37RPH9YgFNdYV1a2zykKm"
+        ]
+      },
+      "xpub": "xpub661MyMwAqRbcFWohJWt7PHsFEJfZAvw9ZxwQoDa4SoMgsDDM1T7WK3u9E4edkC4ugRnZ8E4xDZRpk8Rnts3Nbt97dPwT52CwBdDWroaZf8U",
+      "watch_only": false,
+      "script_type": "p2pkh",
+      "derivation": null,
+      "private_key_0": "e711975a08cbc059362d1ddfed54fe65c7fde31f704101be9778095d5e52679d"
+    },
+    "standard_encrypted": {
+      "file": "standard_encrypted.wallet",
+      "sha256": "ad879ac25a2c11fbfb261da027837b626a22964741154157e6a789fe571f6079",
+      "encrypted": true,
+      "addresses": {
+        "receiving": [
+          "GfDgK26xXn6ZiJUnzL5DRgwwV7q86E28cq",
+          "GRA7yJPv6HvgqvZexnsXLFDGt9H2bAhsdW",
+          "GNDpnkXtZrZUhXGKHWNtabzpq6W11PKQo2"
+        ],
+        "change": [
+          "GcHaQfge99xouitnB7gRJTta1KGfqFqwFq",
+          "GZHhEaMRVkqdJpYD2DRubJuqgeKrndVUxp",
+          "GTwth63LcMkGD37RPH9YgFNdYV1a2zykKm"
+        ]
+      },
+      "xpub": "xpub661MyMwAqRbcFWohJWt7PHsFEJfZAvw9ZxwQoDa4SoMgsDDM1T7WK3u9E4edkC4ugRnZ8E4xDZRpk8Rnts3Nbt97dPwT52CwBdDWroaZf8U",
+      "watch_only": false,
+      "script_type": "p2pkh",
+      "derivation": null,
+      "private_key_0": "e711975a08cbc059362d1ddfed54fe65c7fde31f704101be9778095d5e52679d"
+    },
+    "segwit": {
+      "file": "segwit.wallet",
+      "sha256": "1ae00bd8bf448558006d28ed1e951414f383383f23d5d3a6a1a2b74f52a56d94",
+      "encrypted": false,
+      "addresses": {
+        "receiving": [
+          "btg1q3g5tmkmlvxryhh843v4dz026avatc0zz4n35gp",
+          "btg1q9pzjpjq4nqx5ycnywekcmycqz0wjp2nqvxnplm",
+          "btg1qk8pyjanxrtv9039mz3muzjalfuk9r5xu7jhz6e"
+        ],
+        "change": [
+          "btg1qdy94n2q5qcp0kg7v9yzwe6wvfkhnvyzj0h4rlf",
+          "btg1q6xwxcw6m9ga35687tnu5tstmsvmzjwdn5lduwy",
+          "btg1qgl92qp6haea2ktxe93umzsyhv9z8u32xa9s547"
+        ]
+      },
+      "xpub": "zpub6nsHdRuY92FsMKdbn9BfjBCG6X8pyhCibNP6uDvpnw2cyrVhecvHRMa3Ne8kdJZxjxgwnpbHLkcR4bfnhHy6auHPJyDTQ3kianeuVLdkCYQ",
+      "watch_only": false,
+      "script_type": "p2wpkh",
+      "derivation": null,
+      "private_key_0": "7349077f02d48ee64fd953fbbc41663ec18aad88e34d7cde05ba30d6ece38e29"
+    },
+    "watch_xpub": {
+      "file": "watch_xpub.wallet",
+      "sha256": "88d7a86031ff19ed23ed90de52b2633653a34e9a0db68f0d69df9d8afdc31242",
+      "encrypted": false,
+      "addresses": {
+        "receiving": [
+          "GfDgK26xXn6ZiJUnzL5DRgwwV7q86E28cq",
+          "GRA7yJPv6HvgqvZexnsXLFDGt9H2bAhsdW",
+          "GNDpnkXtZrZUhXGKHWNtabzpq6W11PKQo2"
+        ],
+        "change": [
+          "GcHaQfge99xouitnB7gRJTta1KGfqFqwFq",
+          "GZHhEaMRVkqdJpYD2DRubJuqgeKrndVUxp",
+          "GTwth63LcMkGD37RPH9YgFNdYV1a2zykKm"
+        ]
+      },
+      "xpub": "xpub661MyMwAqRbcFWohJWt7PHsFEJfZAvw9ZxwQoDa4SoMgsDDM1T7WK3u9E4edkC4ugRnZ8E4xDZRpk8Rnts3Nbt97dPwT52CwBdDWroaZf8U",
+      "watch_only": true,
+      "script_type": "p2pkh",
+      "derivation": null
+    },
+    "custom_derivation": {
+      "file": "custom_derivation.wallet",
+      "sha256": "2cc1c7ceb57ac2ddf6b461d43d21082422c568e5b3dca5f9726152f1b2c9e872",
+      "encrypted": false,
+      "addresses": {
+        "receiving": [
+          "GZtTbEgKMXxBX61F1Rv5UqWLtHu8HpCjEt",
+          "GJnjs6oudbkEVFE97WvigZAWqcM6wPYiFr",
+          "GWg6PRUzo3bVprMvJwQPeEiuUAUYZo42gT"
+        ],
+        "change": [
+          "GRPTG55mAKs5shC1dhJ1eGyRNdE71x3tkY",
+          "GefNPsQrU7y7iznBStoAL8S373zESPjdXw",
+          "GN1YsS2HrGwvf6XNbnNtaDt4eo6gp7NkcN"
+        ]
+      },
+      "xpub": "xpub6Bkx6jmBvsbt4RPCNCzrbLJQZU5sf5nv5mSf9XzvFbY2avrJkeT1XWm2Qo4zmKCRgf4yXARzoG3o1JRWTZUqJuW6Fo6BZre224aXEzkqyjY",
+      "watch_only": false,
+      "script_type": "p2pkh",
+      "derivation": null,
+      "private_key_0": "b7aef982eb87d6950fe1a9053d15e758dea793ecea0d6f0e2c38b202e6bc92be"
+    },
+    "imported_key": {
+      "file": "imported_key.wallet",
+      "sha256": "4b810421bdda60e2c5838ce2bd5aa46fde2c0978bc88a15b541ab9470836a064",
+      "encrypted": false,
+      "addresses": [
+        "GgrjeDFLF5qeutunMJFzc5TwwhtEzSBvx8"
+      ],
+      "private_key_0": "1111111111111111111111111111111111111111111111111111111111111111",
+      "watch_only": false
+    },
+    "watch_address": {
+      "file": "watch_address.wallet",
+      "sha256": "20ca5637fbef9edfe60f24c54d868c56d8161f6f25053e4311722a3f6a04650c",
+      "encrypted": false,
+      "addresses": [
+        "GgrjeDFLF5qeutunMJFzc5TwwhtEzSBvx8"
+      ],
+      "watch_only": true
+    },
+    "multisig_legacy": {
+      "file": "multisig_legacy.wallet",
+      "sha256": "8ad228ea8fe1f8d60c872ec9557aed826d7e9619eba4059ccc76072d4f62948a",
+      "encrypted": false,
+      "addresses": {
+        "receiving": [
+          "AQUdBCFYsE1Ysvtpphrptvj5383anGqviK",
+          "AJMkUP2yqDQwASxF2FvYM6vjRb7eEorWHm",
+          "Aap6dKRSFUFtKUZEBTnJA8Ac6AWdu7fmrh"
+        ],
+        "change": [
+          "AZz3JASC6UzXSQ9efnR85EwKC5NZehJ5p2",
+          "AL9D1jdi8M4PovskHRXn3igfPnuReNGS8b",
+          "AathyCp8H9rSem7gdVrgqLWzLfnxPTFw3b"
+        ]
+      },
+      "watch_only": false,
+      "xpubs": [
+        "xpub661MyMwAqRbcFiyme9xRZe855HWfYxvTcYoWpX1E8ZW8DGu35DbthdTxz222XRihFsxrdH4BCEe32DBRyKEerW8CUMAB8FDziiNyDG4ecgT",
+        "xpub661MyMwAqRbcGWvCGM9bRj8eTfFMrani5JYC4gphPn7eZAwXDZivjhrkgC22rEkoUA592vSbLtndGZjLTFDnZPoJdzJPnwWKZr94s2nDE9A"
+      ],
+      "private_keys_0": [
+        "4da14c47093b03e89204bcd87a775defc3b9f4e891dfff0c57dcd47199c424f3",
+        "4d395ae0af6eb9f8fd7f06753c9dfd421a1a0c83eb2e5f8d510ef9e26787cbf1"
+      ]
+    },
+    "multisig_segwit": {
+      "file": "multisig_segwit.wallet",
+      "sha256": "5896614f285d385e891586203026147998db28f7a557a350dc2233e41bdd475a",
+      "encrypted": false,
+      "addresses": {
+        "receiving": [
+          "btg1qa8sp4dgvc3md7jxwrasw824l5ewvugf3m3n7mrhlj24jl864uzaqfnj3vc",
+          "btg1qh9u3s75xv0l2pvwlfjs8ffvc2590yaujl5derg28u4z49srsln9s9w5yhw",
+          "btg1qpxnd4c7xeyg5a034fme8mnpgtwht0w6dxphyd7m5aqldxcaa05yq7rfuul"
+        ],
+        "change": [
+          "btg1qqqeld00hapdz0xhsxsqyu2ssm0x9cq4x7dvzhzl48yd9jtfvhh2qxnmztp",
+          "btg1q2htufh2vsyrvd0w4tlqh78c025fcw2uw92jrzhu9suacwvnqcepsc07cas",
+          "btg1qhl4jzw0r4j9hwlvw7gdz88pgs6estr07eg8el3vksp5wpqljzausavlerx"
+        ]
+      },
+      "watch_only": false,
+      "xpubs": [
+        "Zpub6vZyhw1ShkEwNtXPFXzeotet91qpeZb3m3VdJa4YGM6Hwf6QLwKJ2seAq8tg5gFSJdGSzpFQzmjdux2KhwDdbTc53VfRhUKy9tn8aNiQbWp",
+        "Zpub6vZyhw1ShkEwPgTosjBpfyfTXPaWxBTJDoEJYjt1XZhpHZ8tVHSL4x2xXJtgQVHYWuNjQTdq9RtEAJaEBsCmJMHBD8oeNAcJ12YEE4CcSdd"
+      ],
+      "private_keys_0": [
+        "4da14c47093b03e89204bcd87a775defc3b9f4e891dfff0c57dcd47199c424f3",
+        "4d395ae0af6eb9f8fd7f06753c9dfd421a1a0c83eb2e5f8d510ef9e26787cbf1"
+      ]
+    },
+    "standard_history": {
+      "file": "standard_history.wallet",
+      "sha256": "e8a55b001cfcd4913b3c1caa597c4a3cbdacd3e4ee12284035238513505ffb59",
+      "encrypted": false,
+      "addresses": {
+        "receiving": [
+          "GfDgK26xXn6ZiJUnzL5DRgwwV7q86E28cq",
+          "GRA7yJPv6HvgqvZexnsXLFDGt9H2bAhsdW",
+          "GNDpnkXtZrZUhXGKHWNtabzpq6W11PKQo2"
+        ],
+        "change": [
+          "GcHaQfge99xouitnB7gRJTta1KGfqFqwFq",
+          "GZHhEaMRVkqdJpYD2DRubJuqgeKrndVUxp",
+          "GTwth63LcMkGD37RPH9YgFNdYV1a2zykKm"
+        ]
+      },
+      "xpub": "xpub661MyMwAqRbcFWohJWt7PHsFEJfZAvw9ZxwQoDa4SoMgsDDM1T7WK3u9E4edkC4ugRnZ8E4xDZRpk8Rnts3Nbt97dPwT52CwBdDWroaZf8U",
+      "watch_only": false,
+      "script_type": "p2pkh",
+      "derivation": null,
+      "private_key_0": "e711975a08cbc059362d1ddfed54fe65c7fde31f704101be9778095d5e52679d",
+      "history": {
+        "txids": [
+          "2d153291ec3e38cf33fa2013c1a0304249de108be1c45deaeb06f3b9094328c8",
+          "92a0543619ffb3e27a94c445892b718ecc0dc80b9b35e2f19c85174a24db7542"
+        ],
+        "raw": [
+          "01000000010000000000000000000000000000000000000000000000000000000000000000ffffffff03020101ffffffff0140420f00000000001976a914ea7804a2c266063572cc009a63dc25dcc0e9d9b588ac00000000",
+          "0100000001c8284309b9f306ebea5dc4e18b10de494230a0c11320fa33cf383eec9132152d000000006b483045022100e459fba5e86603db1d8fe04ed0e34d28b23e9a739d472482c40d3c0c39a28b1a0220271245ecb27fa0e5b19ce7e09365602f98955d7550d2ffbc4c7e23d16728d2d14121030b482838721a38d94847699fed8818b5c5f56500ef72f13489e365b65e5749cffeffffff01301b0f00000000001976a914ca4c60999c46c2108326590b125aefd476dcb11888ac00000000"
+        ],
+        "remaining_value": 990000
+      }
+    }
+  }
+}

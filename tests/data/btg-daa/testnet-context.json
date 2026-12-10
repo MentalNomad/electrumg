@@ -1,0 +1,66 @@
+{
+  "network": "BTG Testnet v3",
+  "rows": [
+    {
+      "height": 50,
+      "block_height": 50,
+      "timestamp": 1519930022,
+      "bits": 520617983
+    },
+    {
+      "height": 51,
+      "block_height": 51,
+      "timestamp": 1519930032,
+      "bits": 520617983
+    },
+    {
+      "height": 6047,
+      "block_height": 6047,
+      "timestamp": 1523591627,
+      "bits": 520240891
+    },
+    {
+      "height": 6048,
+      "block_height": 6048,
+      "timestamp": 1523591676,
+      "bits": 520245035
+    },
+    {
+      "height": 6049,
+      "block_height": 6049,
+      "timestamp": 1523592596,
+      "bits": 520239980
+    },
+    {
+      "height": 14299,
+      "block_height": 14299,
+      "timestamp": 1529310736,
+      "bits": 520617983
+    },
+    {
+      "height": 14300,
+      "block_height": 14300,
+      "timestamp": 1529313079,
+      "bits": 520617983
+    },
+    {
+      "height": 14301,
+      "block_height": 14301,
+      "timestamp": 1529313420,
+      "bits": 520617983
+    },
+    {
+      "height": 14345,
+      "block_height": 14345,
+      "timestamp": 1529324543,
+      "bits": 520617983
+    },
+    {
+      "height": 14346,
+      "block_height": 14346,
+      "timestamp": 1529324973,
+      "bits": 520407058
+    }
+  ],
+  "provenance": "Retained real headers from btg-core31/evidence/history-readiness/testnet-v3-archive-02; inspection.json sha256:c542c3b5724563cd8cb2997c45292e2ed2c1cbe20d71c1af98845f8b55253ef0."
+}

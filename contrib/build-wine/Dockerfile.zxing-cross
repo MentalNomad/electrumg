@@ -1,0 +1,23 @@
+FROM debian:trixie-slim@sha256:13f29b6806e531c3ff3b565bb6eed73f2132506c8c9d41bb996065ca20fb27f2
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN rm -f /etc/apt/sources.list.d/debian.sources \
+    && printf '%s\n' \
+        'deb [check-valid-until=no signed-by=/usr/share/keyrings/debian-archive-keyring.gpg] http://snapshot.debian.org/archive/debian/20261024T000000Z/ trixie main' \
+        'deb [check-valid-until=no signed-by=/usr/share/keyrings/debian-archive-keyring.gpg] http://snapshot.debian.org/archive/debian/20261024T000000Z/ trixie-updates main' \
+        'deb [check-valid-until=no signed-by=/usr/share/keyrings/debian-archive-keyring.gpg] http://snapshot.debian.org/archive/debian-security/20261024T000000Z/ trixie-security main' \
+        > /etc/apt/sources.list.d/debian.list \
+    && apt-get update \
+    && apt-get install --yes --no-install-recommends \
+        binutils-mingw-w64-x86-64 \
+        ca-certificates \
+        cmake \
+        g++-mingw-w64-x86-64-posix \
+        gcc-mingw-w64-x86-64-posix \
+        make \
+        tar \
+        wget \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /workspace

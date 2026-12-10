@@ -1,0 +1,961 @@
+{
+  "network": "BTG mainnet",
+  "pinned_core": "BTCGPU-21.3-asmap@4ca55feaad7958d24593f0980aca20784eb54ebc",
+  "core_replay_evidence": {
+    "491407": "m5-mainnet-replay491407-01.log sha256:d94833e2ea79d2143174c0a7cea05775f0cd06dcb60bf3dd06f15a232b45eb4e",
+    "499437": "m5-mainnet-replay499437-01.log sha256:ee45c80ea3a56887756e664556776bdebc7d9cf8928e9fef3ea09d1db9ec2cda",
+    "536245": "m5-mainnet-replay536245-01.log sha256:7de2c26f00a44dcb19295a60c55614a979a349305ed1c6cb850d1eef12e495d3"
+  },
+  "archive_sources": [
+    "mainnet-prefix491407-group01/mainnet-489363-491407-01/height-ordered.dat sha256:d6d2cc41b36c464d1b577c4c1d227d184882c7b46386b5d953de38543748d458",
+    "mainnet-premine499437-01/mainnet-491408-499437-01/height-ordered.dat sha256:57de431118c3fff241d3dc8c12e5f179fc4ba95d2939a9094b06f0075fd8ea19",
+    "mainnet-prefix536245-group01/mainnet-531065-536245-01/height-ordered.dat sha256:86892c4eb5e2a6e8bc830b10bbfa0e154c5d1a144700c15d57a02d78d91c1601"
+  ],
+  "rows": [
+    {
+      "height": 491395,
+      "block_height": 491395,
+      "timestamp": 1508801487,
+      "bits": 402713392
+    },
+    {
+      "height": 491396,
+      "block_height": 491396,
+      "timestamp": 1508801963,
+      "bits": 402713392
+    },
+    {
+      "height": 491397,
+      "block_height": 491397,
+      "timestamp": 1508802620,
+      "bits": 402713392
+    },
+    {
+      "height": 491398,
+      "block_height": 491398,
+      "timestamp": 1508803336,
+      "bits": 402713392
+    },
+    {
+      "height": 491399,
+      "block_height": 491399,
+      "timestamp": 1508803890,
+      "bits": 402713392
+    },
+    {
+      "height": 491400,
+      "block_height": 491400,
+      "timestamp": 1508804388,
+      "bits": 402713392
+    },
+    {
+      "height": 491401,
+      "block_height": 491401,
+      "timestamp": 1508804637,
+      "bits": 402713392
+    },
+    {
+      "height": 491402,
+      "block_height": 491402,
+      "timestamp": 1508806096,
+      "bits": 402713392
+    },
+    {
+      "height": 491403,
+      "block_height": 491403,
+      "timestamp": 1508806419,
+      "bits": 402713392
+    },
+    {
+      "height": 491404,
+      "block_height": 491404,
+      "timestamp": 1508807074,
+      "bits": 402713392
+    },
+    {
+      "height": 491405,
+      "block_height": 491405,
+      "timestamp": 1508807422,
+      "bits": 402713392
+    },
+    {
+      "height": 491406,
+      "block_height": 491406,
+      "timestamp": 1508807855,
+      "bits": 402713392
+    },
+    {
+      "height": 491407,
+      "block_height": 491407,
+      "timestamp": 1510493641,
+      "bits": 520617983
+    },
+    {
+      "height": 491408,
+      "block_height": 491408,
+      "timestamp": 1510493677,
+      "bits": 520617983
+    },
+    {
+      "height": 499396,
+      "block_height": 499396,
+      "timestamp": 1510541746,
+      "bits": 520617983
+    },
+    {
+      "height": 499397,
+      "block_height": 499397,
+      "timestamp": 1510541750,
+      "bits": 520617983
+    },
+    {
+      "height": 499398,
+      "block_height": 499398,
+      "timestamp": 1510541755,
+      "bits": 520617983
+    },
+    {
+      "height": 499399,
+      "block_height": 499399,
+      "timestamp": 1510541760,
+      "bits": 520617983
+    },
+    {
+      "height": 499400,
+      "block_height": 499400,
+      "timestamp": 1510541761,
+      "bits": 520617983
+    },
+    {
+      "height": 499401,
+      "block_height": 499401,
+      "timestamp": 1510541766,
+      "bits": 520617983
+    },
+    {
+      "height": 499402,
+      "block_height": 499402,
+      "timestamp": 1510541768,
+      "bits": 520617983
+    },
+    {
+      "height": 499403,
+      "block_height": 499403,
+      "timestamp": 1510541777,
+      "bits": 520617983
+    },
+    {
+      "height": 499404,
+      "block_height": 499404,
+      "timestamp": 1510541784,
+      "bits": 520617983
+    },
+    {
+      "height": 499405,
+      "block_height": 499405,
+      "timestamp": 1510541785,
+      "bits": 520617983
+    },
+    {
+      "height": 499406,
+      "block_height": 499406,
+      "timestamp": 1510541787,
+      "bits": 520617983
+    },
+    {
+      "height": 499407,
+      "block_height": 499407,
+      "timestamp": 1510541803,
+      "bits": 487587839
+    },
+    {
+      "height": 499408,
+      "block_height": 499408,
+      "timestamp": 1510541863,
+      "bits": 487587839
+    },
+    {
+      "height": 499409,
+      "block_height": 499409,
+      "timestamp": 1510541891,
+      "bits": 487587839
+    },
+    {
+      "height": 499410,
+      "block_height": 499410,
+      "timestamp": 1510541894,
+      "bits": 487587839
+    },
+    {
+      "height": 499411,
+      "block_height": 499411,
+      "timestamp": 1510541917,
+      "bits": 487587839
+    },
+    {
+      "height": 499412,
+      "block_height": 499412,
+      "timestamp": 1510541931,
+      "bits": 487587839
+    },
+    {
+      "height": 499413,
+      "block_height": 499413,
+      "timestamp": 1510541966,
+      "bits": 487587839
+    },
+    {
+      "height": 499414,
+      "block_height": 499414,
+      "timestamp": 1510541978,
+      "bits": 487587839
+    },
+    {
+      "height": 499415,
+      "block_height": 499415,
+      "timestamp": 1510542001,
+      "bits": 487587839
+    },
+    {
+      "height": 499416,
+      "block_height": 499416,
+      "timestamp": 1510542002,
+      "bits": 487587839
+    },
+    {
+      "height": 499417,
+      "block_height": 499417,
+      "timestamp": 1510542014,
+      "bits": 487587839
+    },
+    {
+      "height": 499418,
+      "block_height": 499418,
+      "timestamp": 1510542024,
+      "bits": 487587839
+    },
+    {
+      "height": 499419,
+      "block_height": 499419,
+      "timestamp": 1510542033,
+      "bits": 487587839
+    },
+    {
+      "height": 499420,
+      "block_height": 499420,
+      "timestamp": 1510542038,
+      "bits": 487587839
+    },
+    {
+      "height": 499421,
+      "block_height": 499421,
+      "timestamp": 1510542043,
+      "bits": 487587839
+    },
+    {
+      "height": 499422,
+      "block_height": 499422,
+      "timestamp": 1510542050,
+      "bits": 487587839
+    },
+    {
+      "height": 499423,
+      "block_height": 499423,
+      "timestamp": 1510542058,
+      "bits": 487587839
+    },
+    {
+      "height": 499424,
+      "block_height": 499424,
+      "timestamp": 1510542069,
+      "bits": 487587839
+    },
+    {
+      "height": 499425,
+      "block_height": 499425,
+      "timestamp": 1510542075,
+      "bits": 487587839
+    },
+    {
+      "height": 499426,
+      "block_height": 499426,
+      "timestamp": 1510542082,
+      "bits": 487587839
+    },
+    {
+      "height": 499427,
+      "block_height": 499427,
+      "timestamp": 1510542084,
+      "bits": 487587839
+    },
+    {
+      "height": 499428,
+      "block_height": 499428,
+      "timestamp": 1510542088,
+      "bits": 487587839
+    },
+    {
+      "height": 499429,
+      "block_height": 499429,
+      "timestamp": 1510542090,
+      "bits": 487587839
+    },
+    {
+      "height": 499430,
+      "block_height": 499430,
+      "timestamp": 1510542102,
+      "bits": 487587839
+    },
+    {
+      "height": 499431,
+      "block_height": 499431,
+      "timestamp": 1510542107,
+      "bits": 487587839
+    },
+    {
+      "height": 499432,
+      "block_height": 499432,
+      "timestamp": 1510542118,
+      "bits": 487587839
+    },
+    {
+      "height": 499433,
+      "block_height": 499433,
+      "timestamp": 1510542132,
+      "bits": 487587839
+    },
+    {
+      "height": 499434,
+      "block_height": 499434,
+      "timestamp": 1510542138,
+      "bits": 487587839
+    },
+    {
+      "height": 499435,
+      "block_height": 499435,
+      "timestamp": 1510542149,
+      "bits": 487587839
+    },
+    {
+      "height": 499436,
+      "block_height": 499436,
+      "timestamp": 1510542150,
+      "bits": 487587839
+    },
+    {
+      "height": 499437,
+      "block_height": 499437,
+      "timestamp": 1510542155,
+      "bits": 487420066
+    },
+    {
+      "height": 536154,
+      "block_height": 536154,
+      "timestamp": 1530620773,
+      "bits": 474166730
+    },
+    {
+      "height": 536155,
+      "block_height": 536155,
+      "timestamp": 1530622023,
+      "bits": 474109383
+    },
+    {
+      "height": 536156,
+      "block_height": 536156,
+      "timestamp": 1530622240,
+      "bits": 474047943
+    },
+    {
+      "height": 536157,
+      "block_height": 536157,
+      "timestamp": 1530622607,
+      "bits": 473995429
+    },
+    {
+      "height": 536158,
+      "block_height": 536158,
+      "timestamp": 1530623549,
+      "bits": 473936385
+    },
+    {
+      "height": 536159,
+      "block_height": 536159,
+      "timestamp": 1530623677,
+      "bits": 473876397
+    },
+    {
+      "height": 536160,
+      "block_height": 536160,
+      "timestamp": 1530624935,
+      "bits": 473820726
+    },
+    {
+      "height": 536161,
+      "block_height": 536161,
+      "timestamp": 1530624945,
+      "bits": 473769795
+    },
+    {
+      "height": 536162,
+      "block_height": 536162,
+      "timestamp": 1530626894,
+      "bits": 473736679
+    },
+    {
+      "height": 536163,
+      "block_height": 536163,
+      "timestamp": 1530628272,
+      "bits": 473702315
+    },
+    {
+      "height": 536164,
+      "block_height": 536164,
+      "timestamp": 1530628494,
+      "bits": 473666732
+    },
+    {
+      "height": 536165,
+      "block_height": 536165,
+      "timestamp": 1530628707,
+      "bits": 473630185
+    },
+    {
+      "height": 536166,
+      "block_height": 536166,
+      "timestamp": 1530629426,
+      "bits": 473592884
+    },
+    {
+      "height": 536167,
+      "block_height": 536167,
+      "timestamp": 1530630400,
+      "bits": 473554854
+    },
+    {
+      "height": 536168,
+      "block_height": 536168,
+      "timestamp": 1530630689,
+      "bits": 473858118
+    },
+    {
+      "height": 536169,
+      "block_height": 536169,
+      "timestamp": 1530632783,
+      "bits": 474021518
+    },
+    {
+      "height": 536170,
+      "block_height": 536170,
+      "timestamp": 1530632817,
+      "bits": 474036364
+    },
+    {
+      "height": 536171,
+      "block_height": 536171,
+      "timestamp": 1530633765,
+      "bits": 474027937
+    },
+    {
+      "height": 536172,
+      "block_height": 536172,
+      "timestamp": 1530634157,
+      "bits": 474153523
+    },
+    {
+      "height": 536173,
+      "block_height": 536173,
+      "timestamp": 1530637246,
+      "bits": 474189167
+    },
+    {
+      "height": 536174,
+      "block_height": 536174,
+      "timestamp": 1530637615,
+      "bits": 474118591
+    },
+    {
+      "height": 536175,
+      "block_height": 536175,
+      "timestamp": 1530638328,
+      "bits": 474506195
+    },
+    {
+      "height": 536176,
+      "block_height": 536176,
+      "timestamp": 1530639256,
+      "bits": 474475677
+    },
+    {
+      "height": 536177,
+      "block_height": 536177,
+      "timestamp": 1530639287,
+      "bits": 474630775
+    },
+    {
+      "height": 536178,
+      "block_height": 536178,
+      "timestamp": 1530639380,
+      "bits": 474621395
+    },
+    {
+      "height": 536179,
+      "block_height": 536179,
+      "timestamp": 1530639936,
+      "bits": 475329939
+    },
+    {
+      "height": 536180,
+      "block_height": 536180,
+      "timestamp": 1530640048,
+      "bits": 475099333
+    },
+    {
+      "height": 536181,
+      "block_height": 536181,
+      "timestamp": 1530640608,
+      "bits": 475135201
+    },
+    {
+      "height": 536182,
+      "block_height": 536182,
+      "timestamp": 1530641242,
+      "bits": 475315389
+    },
+    {
+      "height": 536183,
+      "block_height": 536183,
+      "timestamp": 1530641306,
+      "bits": 475362528
+    },
+    {
+      "height": 536184,
+      "block_height": 536184,
+      "timestamp": 1530643193,
+      "bits": 475285035
+    },
+    {
+      "height": 536185,
+      "block_height": 536185,
+      "timestamp": 1530643685,
+      "bits": 475410855
+    },
+    {
+      "height": 536186,
+      "block_height": 536186,
+      "timestamp": 1530644588,
+      "bits": 475243711
+    },
+    {
+      "height": 536187,
+      "block_height": 536187,
+      "timestamp": 1530645077,
+      "bits": 475384911
+    },
+    {
+      "height": 536188,
+      "block_height": 536188,
+      "timestamp": 1530645130,
+      "bits": 475455958
+    },
+    {
+      "height": 536189,
+      "block_height": 536189,
+      "timestamp": 1530648262,
+      "bits": 475131397
+    },
+    {
+      "height": 536190,
+      "block_height": 536190,
+      "timestamp": 1530648785,
+      "bits": 475633025
+    },
+    {
+      "height": 536191,
+      "block_height": 536191,
+      "timestamp": 1530648918,
+      "bits": 475507233
+    },
+    {
+      "height": 536192,
+      "block_height": 536192,
+      "timestamp": 1530650623,
+      "bits": 475761078
+    },
+    {
+      "height": 536193,
+      "block_height": 536193,
+      "timestamp": 1530650705,
+      "bits": 475878065
+    },
+    {
+      "height": 536194,
+      "block_height": 536194,
+      "timestamp": 1530650752,
+      "bits": 475723045
+    },
+    {
+      "height": 536195,
+      "block_height": 536195,
+      "timestamp": 1530652075,
+      "bits": 476415395
+    },
+    {
+      "height": 536196,
+      "block_height": 536196,
+      "timestamp": 1530652580,
+      "bits": 476537944
+    },
+    {
+      "height": 536197,
+      "block_height": 536197,
+      "timestamp": 1530653948,
+      "bits": 476667527
+    },
+    {
+      "height": 536198,
+      "block_height": 536198,
+      "timestamp": 1530655013,
+      "bits": 476795296
+    },
+    {
+      "height": 536199,
+      "block_height": 536199,
+      "timestamp": 1530655029,
+      "bits": 476533181
+    },
+    {
+      "height": 536200,
+      "block_height": 536200,
+      "timestamp": 1530655166,
+      "bits": 489184237
+    },
+    {
+      "height": 536201,
+      "block_height": 536201,
+      "timestamp": 1530655444,
+      "bits": 489184237
+    },
+    {
+      "height": 536202,
+      "block_height": 536202,
+      "timestamp": 1530655837,
+      "bits": 489184237
+    },
+    {
+      "height": 536203,
+      "block_height": 536203,
+      "timestamp": 1530655885,
+      "bits": 489184237
+    },
+    {
+      "height": 536204,
+      "block_height": 536204,
+      "timestamp": 1530656584,
+      "bits": 489184237
+    },
+    {
+      "height": 536205,
+      "block_height": 536205,
+      "timestamp": 1530656791,
+      "bits": 489184237
+    },
+    {
+      "height": 536206,
+      "block_height": 536206,
+      "timestamp": 1530656801,
+      "bits": 489184237
+    },
+    {
+      "height": 536207,
+      "block_height": 536207,
+      "timestamp": 1530656967,
+      "bits": 489184237
+    },
+    {
+      "height": 536208,
+      "block_height": 536208,
+      "timestamp": 1530657093,
+      "bits": 489184237
+    },
+    {
+      "height": 536209,
+      "block_height": 536209,
+      "timestamp": 1530657191,
+      "bits": 489184237
+    },
+    {
+      "height": 536210,
+      "block_height": 536210,
+      "timestamp": 1530657368,
+      "bits": 489184237
+    },
+    {
+      "height": 536211,
+      "block_height": 536211,
+      "timestamp": 1530657531,
+      "bits": 489184237
+    },
+    {
+      "height": 536212,
+      "block_height": 536212,
+      "timestamp": 1530657598,
+      "bits": 489184237
+    },
+    {
+      "height": 536213,
+      "block_height": 536213,
+      "timestamp": 1530657624,
+      "bits": 489184237
+    },
+    {
+      "height": 536214,
+      "block_height": 536214,
+      "timestamp": 1530657701,
+      "bits": 489184237
+    },
+    {
+      "height": 536215,
+      "block_height": 536215,
+      "timestamp": 1530657976,
+      "bits": 489184237
+    },
+    {
+      "height": 536216,
+      "block_height": 536216,
+      "timestamp": 1530658053,
+      "bits": 489184237
+    },
+    {
+      "height": 536217,
+      "block_height": 536217,
+      "timestamp": 1530658200,
+      "bits": 489184237
+    },
+    {
+      "height": 536218,
+      "block_height": 536218,
+      "timestamp": 1530658214,
+      "bits": 489184237
+    },
+    {
+      "height": 536219,
+      "block_height": 536219,
+      "timestamp": 1530658536,
+      "bits": 489184237
+    },
+    {
+      "height": 536220,
+      "block_height": 536220,
+      "timestamp": 1530658608,
+      "bits": 489184237
+    },
+    {
+      "height": 536221,
+      "block_height": 536221,
+      "timestamp": 1530658642,
+      "bits": 489184237
+    },
+    {
+      "height": 536222,
+      "block_height": 536222,
+      "timestamp": 1530658759,
+      "bits": 489184237
+    },
+    {
+      "height": 536223,
+      "block_height": 536223,
+      "timestamp": 1530659403,
+      "bits": 489184237
+    },
+    {
+      "height": 536224,
+      "block_height": 536224,
+      "timestamp": 1530659435,
+      "bits": 489184237
+    },
+    {
+      "height": 536225,
+      "block_height": 536225,
+      "timestamp": 1530659438,
+      "bits": 489184237
+    },
+    {
+      "height": 536226,
+      "block_height": 536226,
+      "timestamp": 1530659489,
+      "bits": 489184237
+    },
+    {
+      "height": 536227,
+      "block_height": 536227,
+      "timestamp": 1530659525,
+      "bits": 489184237
+    },
+    {
+      "height": 536228,
+      "block_height": 536228,
+      "timestamp": 1530659530,
+      "bits": 489184237
+    },
+    {
+      "height": 536229,
+      "block_height": 536229,
+      "timestamp": 1530659580,
+      "bits": 489184237
+    },
+    {
+      "height": 536230,
+      "block_height": 536230,
+      "timestamp": 1530659708,
+      "bits": 489184237
+    },
+    {
+      "height": 536231,
+      "block_height": 536231,
+      "timestamp": 1530659718,
+      "bits": 489184237
+    },
+    {
+      "height": 536232,
+      "block_height": 536232,
+      "timestamp": 1530659777,
+      "bits": 489184237
+    },
+    {
+      "height": 536233,
+      "block_height": 536233,
+      "timestamp": 1530659797,
+      "bits": 489184237
+    },
+    {
+      "height": 536234,
+      "block_height": 536234,
+      "timestamp": 1530659966,
+      "bits": 489184237
+    },
+    {
+      "height": 536235,
+      "block_height": 536235,
+      "timestamp": 1530660318,
+      "bits": 489184237
+    },
+    {
+      "height": 536236,
+      "block_height": 536236,
+      "timestamp": 1530660446,
+      "bits": 489184237
+    },
+    {
+      "height": 536237,
+      "block_height": 536237,
+      "timestamp": 1530660744,
+      "bits": 489184237
+    },
+    {
+      "height": 536238,
+      "block_height": 536238,
+      "timestamp": 1530660771,
+      "bits": 489184237
+    },
+    {
+      "height": 536239,
+      "block_height": 536239,
+      "timestamp": 1530660956,
+      "bits": 489184237
+    },
+    {
+      "height": 536240,
+      "block_height": 536240,
+      "timestamp": 1530661286,
+      "bits": 489184237
+    },
+    {
+      "height": 536241,
+      "block_height": 536241,
+      "timestamp": 1530661326,
+      "bits": 489184237
+    },
+    {
+      "height": 536242,
+      "block_height": 536242,
+      "timestamp": 1530661551,
+      "bits": 489184237
+    },
+    {
+      "height": 536243,
+      "block_height": 536243,
+      "timestamp": 1530661615,
+      "bits": 489184237
+    },
+    {
+      "height": 536244,
+      "block_height": 536244,
+      "timestamp": 1530661659,
+      "bits": 489184237
+    },
+    {
+      "height": 536245,
+      "block_height": 536245,
+      "timestamp": 1530662336,
+      "bits": 487122588
+    }
+  ],
+  "vectors": [
+    {
+      "height": 491406,
+      "timestamp": 1508807855,
+      "expected_nbits": 402713392
+    },
+    {
+      "height": 491407,
+      "timestamp": 1510493641,
+      "expected_nbits": 520617983
+    },
+    {
+      "height": 491408,
+      "timestamp": 1510493677,
+      "expected_nbits": 520617983
+    },
+    {
+      "height": 499406,
+      "timestamp": 1510541787,
+      "expected_nbits": 520617983
+    },
+    {
+      "height": 499407,
+      "timestamp": 1510541803,
+      "expected_nbits": 487587839
+    },
+    {
+      "height": 499436,
+      "timestamp": 1510542150,
+      "expected_nbits": 487587839
+    },
+    {
+      "height": 499437,
+      "timestamp": 1510542155,
+      "expected_nbits": 487420066
+    },
+    {
+      "height": 536199,
+      "timestamp": 1530655029,
+      "expected_nbits": 476533181
+    },
+    {
+      "height": 536200,
+      "timestamp": 1530655166,
+      "expected_nbits": 489184237
+    },
+    {
+      "height": 536244,
+      "timestamp": 1530661659,
+      "expected_nbits": 489184237
+    },
+    {
+      "height": 536245,
+      "timestamp": 1530662336,
+      "expected_nbits": 487122588
+    }
+  ]
+}

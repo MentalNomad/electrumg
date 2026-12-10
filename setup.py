@@ -1,0 +1,80 @@
+#!/usr/bin/env python3
+
+# python setup.py sdist --format=zip,gztar
+
+import os
+import sys
+import platform
+import importlib.util
+import argparse
+import subprocess
+
+from setuptools import setup, find_packages
+from setuptools.command.install import install
+
+MIN_PYTHON_VERSION = "3.11.0"
+_min_python_version_tuple = tuple(map(int, (MIN_PYTHON_VERSION.split("."))))
+
+
+if sys.version_info[:3] < _min_python_version_tuple:
+    sys.exit("Error: Electrum requires Python version >= %s..." % MIN_PYTHON_VERSION)
+
+with open('contrib/requirements/requirements.txt') as f:
+    requirements = f.read().splitlines()
+
+# load version.py; needlessly complicated alternative to "imp.load_source":
+version_spec = importlib.util.spec_from_file_location('version', 'electrum/version.py')
+version_module = version = importlib.util.module_from_spec(version_spec)
+version_spec.loader.exec_module(version_module)
+
+data_files = []
+
+if platform.system() in ['Linux', 'FreeBSD', 'DragonFly']:
+    # note: we can't use absolute paths here. see #7787
+    data_files += [
+        (os.path.join('share', 'applications'),               ['electrumg.desktop']),
+        (os.path.join('share', 'pixmaps'),                    ['electrum/gui/icons/electrumg.png']),
+        (os.path.join('share', 'icons/hicolor/128x128/apps'), ['electrum/gui/icons/electrumg.png']),
+    ]
+
+extras_require = {
+    'gui': ['pyqt6'],
+    'crypto': ['cryptography>=50.0.2'],
+    'tests': ['pycryptodomex>=3.7', 'cryptography>=50.0.2', 'pyaes>=0.1a1'],
+    'qml_gui': ['pyqt6~=6.10.2', 'pyqt6-qt6~=6.10.2'],  # should be same-ish version as Android build uses?
+}
+# The full supported software-wallet install includes the GUI and crypto extras.
+# Hardware SDKs stay out of public source extras until their dependency graph and
+# device support are qualified for ElectrumG.
+extras_require['full'] = [pkg for sublist in
+                          (extras_require['gui'], extras_require['crypto'])
+                          for pkg in sublist]
+# legacy. keep 'fast' extra working
+extras_require['fast'] = extras_require['crypto']
+
+
+setup(
+    name="ElectrumG",
+    version=version.ELECTRUM_VERSION,
+    python_requires='>={}'.format(MIN_PYTHON_VERSION),
+    install_requires=requirements,
+    extras_require=extras_require,
+    packages=(['electrum',]
+              + [('electrum.'+pkg) for pkg in
+                 find_packages('electrum', exclude=["tests"])]),
+    package_dir={
+        'electrum': 'electrum'
+    },
+    # Note: MANIFEST.in lists what gets included in the tar.gz, and the
+    # package_data kwarg lists what gets put in site-packages when pip installing the tar.gz.
+    # By specifying include_package_data=True, MANIFEST.in becomes responsible for both.
+    include_package_data=True,
+    scripts=['electrum/electrumg'],
+    data_files=data_files,
+    description="Lightweight Bitcoin Gold Wallet",
+    author="Thomas Voegtlin",
+    author_email="thomasv@electrum.org",
+    license="MIT Licence",
+    url="https://electrum.org",
+    long_description="""Lightweight Bitcoin Wallet""",
+)

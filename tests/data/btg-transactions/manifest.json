@@ -1,0 +1,10 @@
+{
+  "fixture": "legacy-partial-3.2.1.hex",
+  "sha256": "6fddb61da3cd4145ea04a25e8339ce62c385e3170ab4038314568c790d969ffe",
+  "format": "unprefixed ElectrumG 3.2.1 Transaction.serialize() legacy partial transaction",
+  "source": "https://github.com/BTCGPU/electrum",
+  "source_commit": "9ccaacedfe8f0fe378348a16ff19292bd3c05808",
+  "generation": "Executed the pinned released serializer through contrib/make_btg_wallet_fixtures.py:load_release; synthetic P2PKH input with a missing signature, no private keys or real transaction data.",
+  "network": "BTG mainnet serialization parameters",
+  "safety": "Public synthetic fixture. Never fund or broadcast."
+}

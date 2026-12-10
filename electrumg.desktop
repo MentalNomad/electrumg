@@ -1,0 +1,24 @@
+# If you want ElectrumG to appear in a Linux app launcher (start menu), install this by doing:
+# sudo desktop-file-install electrumg.desktop
+# Note: this assumes $HOME/.local/bin is in your $PATH.
+
+[Desktop Entry]
+Comment=Lightweight Bitcoin Gold Client
+Exec=electrumg %u
+GenericName[en_US]=Bitcoin Gold Wallet
+GenericName=Bitcoin Gold Wallet
+Icon=electrumg
+Name[en_US]=ElectrumG Bitcoin Gold Wallet
+Name=ElectrumG Bitcoin Gold Wallet
+Categories=Finance;Network;
+StartupNotify=true
+StartupWMClass=electrumg
+Terminal=false
+Type=Application
+MimeType=x-scheme-handler/bitcoingold;
+Actions=Testnet;
+Keywords=crypto;currency;BTG
+
+[Desktop Action Testnet]
+Exec=electrumg --testnet %u
+Name=Testnet mode

@@ -1,0 +1,5 @@
+deb [check-valid-until=no] https://snapshot.debian.org/archive/debian/20261104T212339Z/ bookworm main
+deb-src [check-valid-until=no] https://snapshot.debian.org/archive/debian/20261104T212339Z/ bookworm main
+deb [check-valid-until=no] https://snapshot.debian.org/archive/debian/20261104T212339Z/ bookworm-updates main
+deb [check-valid-until=no] https://snapshot.debian.org/archive/debian/20261104T212339Z/ bookworm-backports main
+deb [check-valid-until=no] https://snapshot.debian.org/archive/debian-security/20261104T212339Z/ bookworm-security main
