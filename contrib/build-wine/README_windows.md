@@ -1,8 +1,8 @@
-# Running Electrum from source on Windows (development version)
+# Running ElectrumG from source on Windows
 
 ## Prerequisites
 
-- [python3](https://www.python.org/)
+- [Python 3.11 or later](https://www.python.org/)
 - [git](https://gitforwindows.org/)
 
 ## Main steps
@@ -27,7 +27,7 @@ the project dependencies:
 > python3 -m pip install --disable-pip-version-check --no-index --no-deps --upgrade $wheel
 > if ($LASTEXITCODE -ne 0) { throw 'Could not install pinned pip 26.2.2' }
 > Remove-Item -LiteralPath $wheel
-> python3 -m pip install --user -e ".[gui,crypto]"
+> python3 -m pip install --user -e ".[gui,crypto,tests]" pytest
 ```
 
 ### 2. Install `libsecp256k1`
@@ -69,10 +69,12 @@ Alternatively, MSYS2 and MinGW-w64 can be used directly on Windows, as follows.
 (note: this is a bit cumbersome, see [issue #5976](https://github.com/spesmilo/electrum/issues/5976)
 for discussion)
 
-### 3. Run electrum:
+### 3. Check the offline ElectrumG CLI
 
 ```
-> python3 ./run_electrum
+> $profileDir = Join-Path $env:TEMP ([guid]::NewGuid().ToString())
+> python3 ./run_electrum -D $profileDir --regtest --offline version
+> python3 ./run_electrum -D $profileDir --regtest --offline --help
 ```
 
 ### Build and verify the native Windows QR decoder

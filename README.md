@@ -128,4 +128,8 @@ source files and [LICENCE](LICENCE). Upstream project documentation and issue
 channels describe Bitcoin Electrum; they do not certify this BTG port.
 ## Backup scope
 
-This source-only snapshot is based on BTG work commit 4c3face3b and upstream Electrum 4.8.4. It omits CI workflows, private integration notes and wallet fixture files containing signing material. Regenerate synthetic migration fixtures with contrib/make_btg_wallet_fixtures.py using an isolated copy of released ElectrumG 3.2.1; never substitute a real wallet. All feature qualification and hardware restrictions in this README still apply. No package or production deployment is included. Upstream notices and attribution are retained in [LICENCE](LICENCE), [AUTHORS](AUTHORS), and the source. This repository does not distribute an official release from either project.
+This source-only snapshot initially came from BTG work commit 4c3face3b and upstream Electrum 4.8.4. It omits CI workflows, private integration notes and wallet fixture files containing signing material. Regenerate synthetic migration fixtures with contrib/make_btg_wallet_fixtures.py using an isolated copy of released ElectrumG 3.2.1; never substitute a real wallet. All feature qualification and hardware restrictions in this README still apply. No package or production deployment is included. Upstream notices and attribution are retained in [LICENCE](LICENCE), [AUTHORS](AUTHORS), and the source. This repository does not distribute an official release from either project.
+
+## December 12 source refresh
+
+Preserves CLI guidance, witness parsing and PSBT regression fixes from 99053a9. The coordinator passed 161 tests, with two skips. Binary rebuilds and physical-device qualification remain open. Synthetic migration signing fixtures remain excluded from this public source copy.

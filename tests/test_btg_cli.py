@@ -15,6 +15,11 @@ from electrum.transaction import (
 
 
 class BTGCLITransactionTests(unittest.TestCase):
+    def test_request_help_identifies_btg_and_unavailable_lightning(self):
+        args = available_commands()['add_request'].arg_descriptions
+        self.assertIn('BTG', args['amount'])
+        self.assertIn('Unavailable', args['lightning'])
+
     def test_help_advertises_supported_onchain_commands(self):
         for network in (constants.BTGMainnet, constants.BTGTestnet, constants.BTGRegtest):
             with self.subTest(network=network.NET_NAME), patch.object(constants, 'net', network):
