@@ -6,8 +6,8 @@ This uses ElectrumG's pinned Debian-based AppImage builder and emits
 ElectrumG-specific (`electrumg` and `electrumg.desktop`); the Python import
 package remains `electrum` for compatibility with the upstream codebase.
 
-✓ _This binary should be reproducible, meaning you should be able to generate
-   binaries that match the official releases._
+Compare builds from the same ElectrumG revision and pinned recipe when
+checking reproducibility. The current AppImage is an unsigned candidate.
 
 - _Minimum supported target system (i.e. what end-users need): x86_64, glibc 2.36 (Debian 12-equivalent)_
 
@@ -22,8 +22,8 @@ the supported floor from Debian 11/glibc 2.31 to Debian 12/glibc 2.36.
 The bundled CPython is built from the official 3.12.16 source archive with its
 SHA256 checked by `make_appimage.sh`. Qt/PyQt versions and artifact hashes are
 locked in `contrib/deterministic-build/requirements-binaries.txt`. Qt 6.12.0
-fixes earlier QtSvg and FFmpeg issues, but it still has upstream advisories
-whose fixes are scheduled for Qt 6.12.1: CVE-2026-105924 affects QtCore's CBOR
+fixes earlier QtSvg and FFmpeg issues. Other advisories still apply to the
+pinned runtime. CVE-2026-105924 affects QtCore's CBOR
 to JSON conversion; CVE-2026-116337 affects QtNetwork HTTP response handling;
 and CVE-2026-114366/CVE-2026-114369 affect Qt WebSockets. Qt 6.12.0 also has
 CVE-2026-110944 in Qt HTTP Server and CVE-2026-111487 in Qt3D. The AppImage
@@ -32,20 +32,19 @@ Qt5Compat bindings and native libraries. Source review found no product
 `QCborValue`, `QNetworkAccessManager`, `QHttpServer`, or WebSockets call sites;
 the only QtNetwork use disables Qt proxy support, and ElectrumG networking uses
 Python. The built bundle's native module inventory and call-site reachability
-must still be verified. Qt 6.12.1 is not yet available in the pinned PyPI wheel
-set as of 2026-11-14; do not describe this toolchain as free of known Qt
-advisories. [Qt CVE-2026-105924](https://www.qt.io/blog/security-advisory-cve-2026-105924),
+must still be verified. The [native Linux x86_64 wheel for Qt 6.12.1](https://pypi.org/project/PyQt6-Qt6/6.12.1/)
+became available on 2026-11-24. Reassess the Qt 6.12.0 pin and retest the
+AppImage before qualifying a new build. See the advisories for
+[Qt CVE-2026-105924](https://www.qt.io/blog/security-advisory-cve-2026-105924),
 [CVE-2026-116337](https://www.qt.io/blog/security-issue-cve-2026-116337),
 [CVE-2026-114366](https://www.qt.io/blog/security-issue-cve-2026-114366),
 [CVE-2026-114369](https://www.qt.io/blog/security-advisory-cve-2026-114369),
 [CVE-2026-110944](https://www.qt.io/blog/security-advisory-cve-2026-110944),
 [CVE-2026-111487](https://www.qt.io/blog/security-advisory-cve-2026-111487).
 
-OpenSSL 3.5.9 remains pinned because it is the latest official 3.5 LTS release
-available for this build. Upstream fixes for low-severity issues have been
-observed in the unreleased 3.5.10 development source, but no official 3.5.10
-source archive is available as of 2026-11-14. Reassess this pin when an official
-release is published; do not substitute an unreleased source tree.
+The builder pins OpenSSL 3.5.9. [OpenSSL 3.5.10](https://openssl-library.org/news/openssl-3.5-notes/)
+was released on 2026-12-01. Review the security fixes and retest TLS in the
+packaged runtime before qualifying a replacement.
 
 This assumes an Ubuntu host, but it should not be too hard to adapt to another
 similar system. The host architecture should be x86_64 (amd64).
@@ -61,14 +60,14 @@ see [issue #5159](https://github.com/spesmilo/electrum/issues/5159).
 
     (worth reading even if you already have docker)
 
-2. Build binary
+2. Build from the repository root
 
     ```
-    $ ./build.sh
+    $ ./contrib/build-linux/appimage/build.sh
     ```
     If you want reproducibility, try instead e.g.:
     ```
-    $ ELECBUILD_COMMIT=HEAD ./build.sh
+    $ ELECBUILD_COMMIT=HEAD ./contrib/build-linux/appimage/build.sh
     ```
 
 3. The generated binary is in `./dist`.
@@ -82,9 +81,9 @@ Execute the binary as follows: `./electrum*.AppImage --appimage-extract`
 ### How to investigate diff between binaries if reproducibility fails?
 ```
 cd dist/
-./electrum-*-x86_64.AppImage1 --appimage-extract
+./electrumg-*-x86_64.AppImage1 --appimage-extract
 mv squashfs-root/ squashfs-root1/
-./electrum-*-x86_64.AppImage2 --appimage-extract
+./electrumg-*-x86_64.AppImage2 --appimage-extract
 mv squashfs-root/ squashfs-root2/
 $(cd squashfs-root1; find -type f -exec sha256sum '{}' \; > ./../sha256sum1)
 $(cd squashfs-root2; find -type f -exec sha256sum '{}' \; > ./../sha256sum2)

@@ -1442,10 +1442,10 @@ class Commands(Logger):
         The address will be considered as used after this operation.
         If no payment is received, the address will be considered as unused if the payment request is deleted from the wallet.
 
-        arg:decimal:amount:Requested amount (in btc)
+        arg:decimal:amount:Requested amount in BTG
         arg:str:memo:Description of the request
         arg:bool:force:Create new address beyond gap limit, if no more addresses are available.
-        arg:bool:lightning:Create lightning request.
+        arg:bool:lightning:Unavailable in ElectrumG. Use an on-chain request.
         arg:int:expiry:Time in seconds.
         """
         if lightning:

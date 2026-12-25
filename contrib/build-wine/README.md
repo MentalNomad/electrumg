@@ -79,9 +79,9 @@ QtMultimedia and proxy configuration; ElectrumG's only Qt Network use is
 Qt HTTP request API. Qt's [CVE-2026-116337 advisory] still affects Qt 6.12.0
 HTTP response handling. QtCore is also present and remains affected by
 [CVE-2026-105924], which concerns QCborValue-to-JSON conversion; the source
-does not use `QCborValue`. Both are residual library risks, not a claim that
-the modules are patched. Qt 6.12.1 was not available on 2026-11-14. Record
-these limits with any qualification of the unsigned build.
+does not use `QCborValue`. The [native Windows x64 wheel for Qt 6.12.1](https://pypi.org/project/PyQt6-Qt6/6.12.1/)
+became available on 2026-11-24. The builder still pins Qt 6.12.0. Reassess
+that pin and repeat the frozen Qt checks before qualifying a new build.
 
 [CVE-2026-114369 advisory]: https://www.qt.io/blog/security-advisory-cve-2026-114369
 [CVE-2026-110944 advisory]: https://www.qt.io/blog/security-advisory-cve-2026-110944
@@ -176,7 +176,9 @@ output or calls Docker.
 
 
 
-## Code Signing
+## Upstream Bitcoin Electrum signing reference
+
+The following notes describe upstream releases. ElectrumG candidates are unsigned.
 
 Electrum Windows builds are signed with a Microsoft Authenticode™ code signing
 certificate in addition to the GPG-based signatures.

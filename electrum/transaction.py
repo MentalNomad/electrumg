@@ -1968,10 +1968,10 @@ class PartialTxInput(TxInput, PSBTSection):
             raise PSBTInputConsistencyFailure("finalized BTG Lightning HTLC witness has unsupported shape or branch")
 
         try:
-            ops = [opcode for opcode, _data, _pos in script_GetOp(witness_script)]
             decoded = list(script_GetOp(witness_script))
         except (MalformedBitcoinScript, SerializationError, UnexpectedEndOfStream):
             return None
+        ops = [opcode for opcode, _data, _pos in decoded]
         # to_local: IF <revocation key> ELSE <delay> CSV DROP <delayed key> ENDIF CHECKSIG
         is_to_local_script = (
             len(decoded) == 9

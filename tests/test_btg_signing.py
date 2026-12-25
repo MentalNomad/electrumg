@@ -1,5 +1,6 @@
 from types import SimpleNamespace
 import hashlib
+import io
 from unittest.mock import patch
 
 from electrum import bitcoin, lnutil, transaction
@@ -207,6 +208,28 @@ class TestBTGForkIdSigning(ElectrumTestCase):
             txin.witness = bitcoin.construct_witness([b'', sig[:-1] + b'\x01', multisig])
             with self.assertRaisesRegex(transaction.PSBTInputConsistencyFailure, 'FORKID'):
                 txin.validate_data(validate_final=True)
+
+    def test_finalized_native_p2wpkh_without_final_scriptsig(self):
+        key = bytes.fromhex('01' * 31 + '02')
+        pubkey = ECPrivkey(key).get_public_key_bytes(compressed=True)
+        spk = b'\x00\x14' + bitcoin.hash_160(pubkey)
+        funding = self.make_funding_tx(spk)
+        txin = PartialTxInput(prevout=TxOutpoint(txid=bytes.fromhex(funding.txid()), out_idx=0))
+        txin.witness_utxo = funding.outputs()[0]
+        txin.script_descriptor = get_singlesig_descriptor_from_legacy_leaf(
+            pubkey=pubkey.hex(), script_type='p2wpkh')
+        tx = PartialTransaction.from_io([txin], [PartialTxOutput(scriptpubkey=spk, value=120000)])
+        sig = tx.sign_txin(0, key)
+        self.assertEqual(0x41, sig[-1])
+        txin.witness = bitcoin.construct_witness([sig, pubkey])
+        # Write the input map directly. Electrum's normal finalizer would add
+        # an empty FINAL_SCRIPTSIG instead of leaving the field absent.
+        raw = io.BytesIO()
+        tx._serialize_psbt(raw)
+        imported = transaction.tx_from_any(raw.getvalue())
+        self.assertIsNone(imported.inputs()[0].script_sig)
+        self.assertEqual([sig, pubkey], list(imported.inputs()[0].witness_elements()))
+        self.assertTrue(imported.is_complete())
 
     def test_finalized_nested_p2wsh_roundtrip_repeat_and_combine(self):
         with patch.object(transaction, '_btg_forkid_enabled', return_value=True):
